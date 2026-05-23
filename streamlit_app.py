@@ -3,16 +3,11 @@ import streamlit as st
 
 st.set_page_config(page_title="Ranqueador", page_icon="🏆")
 
-DEFAULT_LIST = """Nana Osaki
-Nana Komatsu
-Ren Honjo
-Takumi Ichinose
-Yasushi Takagi
-Nobuo Terashima
-Shinichi Okazaki
-Reira Serizawa
-Junko Saotome
-Shoji Endo"""
+DEFAULT_LIST = """Laranja
+Banana
+Maçã
+Pêra
+Melancia"""
 
 
 def parse_items(text):
